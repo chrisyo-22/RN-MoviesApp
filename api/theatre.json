@@ -1,0 +1,110 @@
+[
+    {
+        "theaterName": "Cineplex Cinemas Yonge-Dundas",
+        "theaterAddr": "10 Dundas Street East, Toronto, ON M5B 2G9",
+        "allowRefund": true,
+        "endorse": true,
+        "snack": true,
+        "vipTag": true,
+        "startPrice": 16.99
+    },
+    {
+        "theaterName": "TIFF Bell Lightbox",
+        "theaterAddr": "350 King Street West, Toronto, ON M5V 3X5",
+        "allowRefund": true,
+        "endorse": true,
+        "snack": false,
+        "vipTag": true,
+        "startPrice": 22.50
+    },
+    {
+        "theaterName": "Landmark Cinemas Country Hills",
+        "theaterAddr": "300 Borough Drive, Scarborough, ON M1P 4P5",
+        "allowRefund": true,
+        "endorse": false,
+        "snack": true,
+        "vipTag": true,
+        "startPrice": 15.99
+    },
+    {
+        "theaterName": "Cineplex VIP Don Mills",
+        "theaterAddr": "1090 Don Mills Road, Toronto, ON M3C 3R6",
+        "allowRefund": true,
+        "endorse": false,
+        "snack": false,
+        "vipTag": true,
+        "startPrice": 28.99
+    },
+    {
+        "theaterName": "Hot Docs Ted Rogers Cinema",
+        "theaterAddr": "506 Bloor Street West, Toronto, ON M5S 1Y3",
+        "allowRefund": true,
+        "endorse": true,
+        "snack": true,
+        "vipTag": true,
+        "startPrice": 14.50
+    },
+    {
+        "theaterName": "Imagine Cinemas Market Square",
+        "theaterAddr": "80 Front Street East, Toronto, ON M5E 1T4",
+        "allowRefund": false,
+        "endorse": true,
+        "snack": false,
+        "vipTag": true,
+        "startPrice": 13.99
+    },
+    {
+        "theaterName": "Cineplex Odeon Queensway",
+        "theaterAddr": "1025 The Queensway, Etobicoke, ON M8Z 6A7",
+        "allowRefund": false,
+        "endorse": true,
+        "snack": true,
+        "vipTag": false,
+        "startPrice": 14.99
+    },
+    {
+        "theaterName": "Rainbow Cinemas Market Square",
+        "theaterAddr": "80 Front Street East, Toronto, ON M5E 1T4",
+        "allowRefund": true,
+        "endorse": true,
+        "snack": false,
+        "vipTag": true,
+        "startPrice": 12.99
+    },
+    {
+        "theaterName": "The Royal Cinema",
+        "theaterAddr": "608 College Street, Toronto, ON M6G 1B4",
+        "allowRefund": true,
+        "endorse": false,
+        "snack": true,
+        "vipTag": true,
+        "startPrice": 15.00
+    },
+    {
+        "theaterName": "Cineplex Cinemas Fairview Mall",
+        "theaterAddr": "1800 Sheppard Avenue East, Toronto, ON M2J 5A7",
+        "allowRefund": true,
+        "endorse": true,
+        "snack": true,
+        "vipTag": true,
+        "startPrice": 16.50
+    },
+    {
+        "theaterName": "Cineplex Cinemas Markham and VIP",
+        "theaterAddr": "179 Enterprise Blvd., Suite 169, Markham, ON L3R 0A1",
+        "allowRefund": true,
+        "endorse": true,
+        "snack": true,
+        "vipTag": true,
+        "startPrice": 27.99
+    },
+    {
+        "theaterName": "SilverCity Richmond Hill Cinemas",
+        "theaterAddr": "8725 Yonge Street, Richmond Hill, ON, L4C 6Z1",
+        "allowRefund": true,
+        "endorse": true,
+        "snack": true,
+        "vipTag": false,
+        "startPrice": 15.99
+    }
+]

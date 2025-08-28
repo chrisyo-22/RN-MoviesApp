@@ -1,0 +1,421 @@
+{
+    "lastVisitCityList": [
+      {
+        "name": "Toronto",
+        "spellName": "toronto",
+        "id": 6001,
+        "fullname": "Ontario/Toronto",
+        "sortLetters": "t"
+      },
+      {
+        "name": "Vancouver",
+        "spellName": "vancouver",
+        "id": 6002,
+        "fullname": "British Columbia/Vancouver",
+        "sortLetters": "v"
+      }
+    ],
+    "hotCityList": [
+      {
+        "name": "Toronto",
+        "spellName": "toronto",
+        "id": 6001,
+        "fullname": "Ontario/Toronto",
+        "sortLetters": "t"
+      },
+      {
+        "name": "Vancouver",
+        "spellName": "vancouver",
+        "id": 6002,
+        "fullname": "British Columbia/Vancouver",
+        "sortLetters": "v"
+      },
+      {
+        "name": "Montreal",
+        "spellName": "montreal",
+        "id": 6003,
+        "fullname": "Quebec/Montreal",
+        "sortLetters": "m"
+      },
+      {
+        "name": "Calgary",
+        "spellName": "calgary",
+        "id": 6004,
+        "fullname": "Alberta/Calgary",
+        "sortLetters": "c"
+      },
+      {
+        "name": "Ottawa",
+        "spellName": "ottawa",
+        "id": 6005,
+        "fullname": "Ontario/Ottawa",
+        "sortLetters": "o"
+      },
+      {
+        "name": "Edmonton",
+        "spellName": "edmonton",
+        "id": 6006,
+        "fullname": "Alberta/Edmonton",
+        "sortLetters": "e"
+      }
+    ],
+    "allCityList": [
+      {
+        "name": "Abbotsford",
+        "spellName": "abbotsford",
+        "id": 7001,
+        "fullname": "British Columbia/Abbotsford",
+        "sortLetters": "a"
+      },
+      {
+        "name": "Ajax",
+        "spellName": "ajax",
+        "id": 7002,
+        "fullname": "Ontario/Ajax",
+        "sortLetters": "a"
+      },
+      {
+        "name": "Barrie",
+        "spellName": "barrie",
+        "id": 7003,
+        "fullname": "Ontario/Barrie",
+        "sortLetters": "b"
+      },
+      {
+        "name": "Brampton",
+        "spellName": "brampton",
+        "id": 7004,
+        "fullname": "Ontario/Brampton",
+        "sortLetters": "b"
+      },
+      {
+        "name": "Burlington",
+        "spellName": "burlington",
+        "id": 7005,
+        "fullname": "Ontario/Burlington",
+        "sortLetters": "b"
+      },
+      {
+        "name": "Burnaby",
+        "spellName": "burnaby",
+        "id": 7006,
+        "fullname": "British Columbia/Burnaby",
+        "sortLetters": "b"
+      },
+      {
+        "name": "Calgary",
+        "spellName": "calgary",
+        "id": 6004,
+        "fullname": "Alberta/Calgary",
+        "sortLetters": "c"
+      },
+      {
+        "name": "Cambridge",
+        "spellName": "cambridge",
+        "id": 7007,
+        "fullname": "Ontario/Cambridge",
+        "sortLetters": "c"
+      },
+      {
+        "name": "Charlottetown",
+        "spellName": "charlottetown",
+        "id": 7008,
+        "fullname": "Prince Edward Island/Charlottetown",
+        "sortLetters": "c"
+      },
+      {
+        "name": "Dartmouth",
+        "spellName": "dartmouth",
+        "id": 7009,
+        "fullname": "Nova Scotia/Dartmouth",
+        "sortLetters": "d"
+      },
+      {
+        "name": "Edmonton",
+        "spellName": "edmonton",
+        "id": 6006,
+        "fullname": "Alberta/Edmonton",
+        "sortLetters": "e"
+      },
+      {
+        "name": "Etobicoke",
+        "spellName": "etobicoke",
+        "id": 7010,
+        "fullname": "Ontario/Etobicoke",
+        "sortLetters": "e"
+      },
+      {
+        "name": "Fredericton",
+        "spellName": "fredericton",
+        "id": 7011,
+        "fullname": "New Brunswick/Fredericton",
+        "sortLetters": "f"
+      },
+      {
+        "name": "Gatineau",
+        "spellName": "gatineau",
+        "id": 7012,
+        "fullname": "Quebec/Gatineau",
+        "sortLetters": "g"
+      },
+      {
+        "name": "Guelph",
+        "spellName": "guelph",
+        "id": 7013,
+        "fullname": "Ontario/Guelph",
+        "sortLetters": "g"
+      },
+      {
+        "name": "Halifax",
+        "spellName": "halifax",
+        "id": 7014,
+        "fullname": "Nova Scotia/Halifax",
+        "sortLetters": "h"
+      },
+      {
+        "name": "Hamilton",
+        "spellName": "hamilton",
+        "id": 7015,
+        "fullname": "Ontario/Hamilton",
+        "sortLetters": "h"
+      },
+      {
+        "name": "Iqaluit",
+        "spellName": "iqaluit",
+        "id": 7016,
+        "fullname": "Nunavut/Iqaluit",
+        "sortLetters": "i"
+      },
+      {
+        "name": "Kingston",
+        "spellName": "kingston",
+        "id": 7017,
+        "fullname": "Ontario/Kingston",
+        "sortLetters": "k"
+      },
+      {
+        "name": "Kitchener",
+        "spellName": "kitchener",
+        "id": 7018,
+        "fullname": "Ontario/Kitchener",
+        "sortLetters": "k"
+      },
+      {
+        "name": "Laval",
+        "spellName": "laval",
+        "id": 7019,
+        "fullname": "Quebec/Laval",
+        "sortLetters": "l"
+      },
+      {
+        "name": "London",
+        "spellName": "london",
+        "id": 7020,
+        "fullname": "Ontario/London",
+        "sortLetters": "l"
+      },
+      {
+        "name": "Longueuil",
+        "spellName": "longueuil",
+        "id": 7021,
+        "fullname": "Quebec/Longueuil",
+        "sortLetters": "l"
+      },
+      {
+        "name": "Markham",
+        "spellName": "markham",
+        "id": 7022,
+        "fullname": "Ontario/Markham",
+        "sortLetters": "m"
+      },
+      {
+        "name": "Mississauga",
+        "spellName": "mississauga",
+        "id": 7023,
+        "fullname": "Ontario/Mississauga",
+        "sortLetters": "m"
+      },
+      {
+        "name": "Moncton",
+        "spellName": "moncton",
+        "id": 7024,
+        "fullname": "New Brunswick/Moncton",
+        "sortLetters": "m"
+      },
+      {
+        "name": "Montreal",
+        "spellName": "montreal",
+        "id": 6003,
+        "fullname": "Quebec/Montreal",
+        "sortLetters": "m"
+      },
+      {
+        "name": "Niagara Falls",
+        "spellName": "niagarafalls",
+        "id": 7025,
+        "fullname": "Ontario/Niagara Falls",
+        "sortLetters": "n"
+      },
+      {
+        "name": "North York",
+        "spellName": "northyork",
+        "id": 7026,
+        "fullname": "Ontario/North York",
+        "sortLetters": "n"
+      },
+      {
+        "name": "Oakville",
+        "spellName": "oakville",
+        "id": 7027,
+        "fullname": "Ontario/Oakville",
+        "sortLetters": "o"
+      },
+      {
+        "name": "Oshawa",
+        "spellName": "oshawa",
+        "id": 7028,
+        "fullname": "Ontario/Oshawa",
+        "sortLetters": "o"
+      },
+      {
+        "name": "Ottawa",
+        "spellName": "ottawa",
+        "id": 6005,
+        "fullname": "Ontario/Ottawa",
+        "sortLetters": "o"
+      },
+      {
+        "name": "Quebec City",
+        "spellName": "quebeccity",
+        "id": 7029,
+        "fullname": "Quebec/Quebec City",
+        "sortLetters": "q"
+      },
+      {
+        "name": "Regina",
+        "spellName": "regina",
+        "id": 7030,
+        "fullname": "Saskatchewan/Regina",
+        "sortLetters": "r"
+      },
+      {
+        "name": "Richmond",
+        "spellName": "richmond",
+        "id": 7031,
+        "fullname": "British Columbia/Richmond",
+        "sortLetters": "r"
+      },
+      {
+        "name": "Richmond Hill",
+        "spellName": "richmondhill",
+        "id": 7032,
+        "fullname": "Ontario/Richmond Hill",
+        "sortLetters": "r"
+      },
+      {
+        "name": "Saint John",
+        "spellName": "saintjohn",
+        "id": 7033,
+        "fullname": "New Brunswick/Saint John",
+        "sortLetters": "s"
+      },
+      {
+        "name": "Saskatoon",
+        "spellName": "saskatoon",
+        "id": 7034,
+        "fullname": "Saskatchewan/Saskatoon",
+        "sortLetters": "s"
+      },
+      {
+        "name": "Scarborough",
+        "spellName": "scarborough",
+        "id": 7035,
+        "fullname": "Ontario/Scarborough",
+        "sortLetters": "s"
+      },
+      {
+        "name": "St. Catharines",
+        "spellName": "stcatharines",
+        "id": 7036,
+        "fullname": "Ontario/St. Catharines",
+        "sortLetters": "s"
+      },
+      {
+        "name": "St. John's",
+        "spellName": "stjohns",
+        "id": 7037,
+        "fullname": "Newfoundland and Labrador/St. John's",
+        "sortLetters": "s"
+      },
+      {
+        "name": "Surrey",
+        "spellName": "surrey",
+        "id": 7038,
+        "fullname": "British Columbia/Surrey",
+        "sortLetters": "s"
+      },
+      {
+        "name": "Thunder Bay",
+        "spellName": "thunderbay",
+        "id": 7039,
+        "fullname": "Ontario/Thunder Bay",
+        "sortLetters": "t"
+      },
+      {
+        "name": "Toronto",
+        "spellName": "toronto",
+        "id": 6001,
+        "fullname": "Ontario/Toronto",
+        "sortLetters": "t"
+      },
+      {
+        "name": "Vancouver",
+        "spellName": "vancouver",
+        "id": 6002,
+        "fullname": "British Columbia/Vancouver",
+        "sortLetters": "v"
+      },
+      {
+        "name": "Victoria",
+        "spellName": "victoria",
+        "id": 7040,
+        "fullname": "British Columbia/Victoria",
+        "sortLetters": "v"
+      },
+      {
+        "name": "Waterloo",
+        "spellName": "waterloo",
+        "id": 7041,
+        "fullname": "Ontario/Waterloo",
+        "sortLetters": "w"
+      },
+      {
+        "name": "Whitehorse",
+        "spellName": "whitehorse",
+        "id": 7042,
+        "fullname": "Yukon/Whitehorse",
+        "sortLetters": "w"
+      },
+      {
+        "name": "Windsor",
+        "spellName": "windsor",
+        "id": 7043,
+        "fullname": "Ontario/Windsor",
+        "sortLetters": "w"
+      },
+      {
+        "name": "Winnipeg",
+        "spellName": "winnipeg",
+        "id": 7044,
+        "fullname": "Manitoba/Winnipeg",
+        "sortLetters": "w"
+      },
+      {
+        "name": "Yellowknife",
+        "spellName": "yellowknife",
+        "id": 7045,
+        "fullname": "Northwest Territories/Yellowknife",
+        "sortLetters": "y"
+      }
+    ]
+}
